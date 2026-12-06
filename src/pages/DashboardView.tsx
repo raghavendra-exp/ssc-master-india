@@ -43,7 +43,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ onNavigate }) => {
     {
       id: 'cgl',
       name: 'SSC CGL',
-      tag: 'Graduation Level • 17,700+ Vacancies',
+      tag: 'Graduation Level • 10,731 Vacancies',
       color: 'from-blue-600 to-indigo-700',
       desc: {
         en: 'Combined Graduate Level for ASO, Income Tax Inspector, GST Inspector, ED, CBI & Group B/C Officers.',
@@ -53,7 +53,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ onNavigate }) => {
     {
       id: 'chsl',
       name: 'SSC CHSL',
-      tag: '10+2 Level • LDC, JSA, DEO',
+      tag: '10+2 Level • Tier-I Live (Dec 3–31)',
       color: 'from-sky-600 to-blue-700',
       desc: {
         en: '10+2 Level Examination for Lower Division Clerk, Junior Secretariat Assistant & Data Entry Operator.',
@@ -63,7 +63,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ onNavigate }) => {
     {
       id: 'mts',
       name: 'SSC MTS & Havaldar',
-      tag: '10th Matric Pass • 9,500+ Vacancies',
+      tag: '10th Matric • 8,859 Final Vacancies',
       color: 'from-emerald-600 to-teal-700',
       desc: {
         en: 'Multi-Tasking (Non-Technical) Staff in Central Ministries & Havaldar in CBIC / CBN (No negative in Session-I).',
@@ -250,13 +250,22 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ onNavigate }) => {
               <span>{language === 'hi' ? 'नवीनतम आधिकारिक सूचनाएं एवं अपडेट' : 'Latest Official SSC Updates & Notices'}</span>
             </h2>
           </div>
-          <button
-            onClick={() => onNavigate('updates')}
-            className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
-          >
-            <span>{language === 'hi' ? 'सभी देखें' : 'View All'}</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </button>
+          <div className="flex items-center gap-3">
+            <button
+              onClick={() => onNavigate('current-affairs')}
+              className="text-xs font-semibold text-amber-700 dark:text-amber-400 hover:underline flex items-center gap-1"
+            >
+              <span>{language === 'hi' ? 'समसामयिकी' : 'Current Affairs'}</span>
+            </button>
+            <span className="text-slate-300 dark:text-slate-700">•</span>
+            <button
+              onClick={() => onNavigate('updates')}
+              className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline flex items-center gap-1"
+            >
+              <span>{language === 'hi' ? 'सभी देखें' : 'View All'}</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </button>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -443,7 +452,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({ onNavigate }) => {
             Official Portal
           </a>
           <span>•</span>
-          <span>Version 2026.1</span>
+          <span>Version 2026.12</span>
         </div>
       </footer>
     </div>

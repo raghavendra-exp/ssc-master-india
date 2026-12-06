@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from 'react';
-import { Search, X, Award, Briefcase, HelpCircle, BookOpen, ChevronRight, FileText } from 'lucide-react';
+import { Search, X, Award, Briefcase, HelpCircle, BookOpen, ChevronRight, Newspaper, Library } from 'lucide-react';
 import { useApp } from '../context/AppContext.tsx';
 
 interface GlobalSearchModalProps {
@@ -15,7 +15,8 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ onNavigate
     examConfigs, 
     postsData, 
     booksData, 
-    formulasData 
+    formulasData,
+    currentAffairsData
   } = useApp();
 
   const [query, setQuery] = useState('');
@@ -83,7 +84,15 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ onNavigate
   const matchedFormulas = cleanQuery ? formulasData.filter(f => 
     f.topic.toLowerCase().includes(cleanQuery) ||
     f.title.en.toLowerCase().includes(cleanQuery) ||
+    f.title.hi.includes(cleanQuery) ||
     f.formula.toLowerCase().includes(cleanQuery)
+  ).slice(0, 3) : [];
+
+  const matchedCurrentAffairs = cleanQuery ? currentAffairsData.filter(ca =>
+    ca.title.en.toLowerCase().includes(cleanQuery) ||
+    ca.title.hi.includes(cleanQuery) ||
+    ca.category.toLowerCase().includes(cleanQuery) ||
+    ca.summary.en.toLowerCase().includes(cleanQuery)
   ).slice(0, 3) : [];
 
   return (
@@ -252,7 +261,63 @@ export const GlobalSearchModal: React.FC<GlobalSearchModalProps> = ({ onNavigate
             </div>
           )}
 
-          {cleanQuery && matchedExams.length === 0 && matchedPosts.length === 0 && matchedQuestions.length === 0 && matchedFormulas.length === 0 && (
+          {/* Books */}
+          {matchedBooks.length > 0 && (
+            <div>
+              <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2 flex items-center gap-1.5">
+                <Library className="w-3.5 h-3.5 text-amber-600" />
+                <span>{language === 'hi' ? 'संदर्भ पुस्तकें' : 'Recommended Books'}</span>
+              </div>
+              <div className="space-y-1.5">
+                {matchedBooks.map(b => (
+                  <button
+                    key={b.id}
+                    onClick={() => {
+                      onNavigate('books-library');
+                      setSearchOpen(false);
+                    }}
+                    className="w-full flex items-center justify-between p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-left transition-colors"
+                  >
+                    <div className="truncate pr-2">
+                      <div className="font-medium text-slate-800 dark:text-slate-200 truncate">{b.title}</div>
+                      <div className="text-xs text-slate-500 dark:text-slate-400">{b.publisher} • {b.subject}</div>
+                    </div>
+                    <ChevronRight className="w-4 h-4 text-slate-400 flex-shrink-0" />
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {/* Current Affairs */}
+          {matchedCurrentAffairs.length > 0 && (
+            <div>
+              <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2 flex items-center gap-1.5">
+                <Newspaper className="w-3.5 h-3.5 text-rose-500" />
+                <span>{language === 'hi' ? 'समसामयिकी (Current Affairs)' : 'Current Affairs'}</span>
+              </div>
+              <div className="space-y-1.5">
+                {matchedCurrentAffairs.map(ca => (
+                  <button
+                    key={ca.id}
+                    onClick={() => {
+                      onNavigate('current-affairs');
+                      setSearchOpen(false);
+                    }}
+                    className="w-full flex items-center justify-between p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-left transition-colors"
+                  >
+                    <div className="truncate pr-2">
+                      <div className="font-medium text-slate-800 dark:text-slate-200 truncate">{ca.title[language]}</div>
+                      <div className="text-xs text-slate-500 dark:text-slate-400">{ca.category} • {ca.date}</div>
+                    </div>
+                    <ChevronRight className="w-4 h-4 text-slate-400 flex-shrink-0" />
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          {cleanQuery && matchedExams.length === 0 && matchedPosts.length === 0 && matchedQuestions.length === 0 && matchedFormulas.length === 0 && matchedBooks.length === 0 && matchedCurrentAffairs.length === 0 && (
             <div className="py-12 text-center text-slate-400">
               <Search className="w-10 h-10 mx-auto text-slate-300 dark:text-slate-600 mb-2" />
               <p className="font-medium">

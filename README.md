@@ -138,7 +138,8 @@ ssc-master-india/
 │   │   ├── vacancies/               # Category-wise vacancy statistics
 │   │   ├── cutoffs/                 # Historical normalized cutoff scores
 │   │   ├── books/                   # Legitimate publisher book mappings
-│   │   ├── updates/                 # Live notifications & Annual Calendar
+│   │   ├── notifications/           # Live notifications & Annual Calendar
+│   │   ├── current-affairs/         # PIB/RBI grounded current affairs briefings
 │   │   ├── formulas/                # Mathematics formula bank
 │   │   ├── flashcards/              # Active recall flashcard decks
 │   │   ├── physical/                # PET/PST criteria
@@ -156,7 +157,7 @@ ssc-master-india/
 │   ├── components/                  # Header, Sidebar, Breadcrumbs, GlobalSearchModal
 │   ├── context/                     # AppContext (Language, Theme, Storage, Data)
 │   ├── data/                        # Bundled initial datasets
-│   ├── pages/                       # 24 modular feature & lab views
+│   ├── pages/                       # 25 modular feature, exam & lab views
 │   ├── types/                       # Full TypeScript domain contracts
 │   ├── App.tsx                      # Main application view router
 │   ├── main.tsx                     # React root mount

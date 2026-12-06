@@ -41,8 +41,8 @@ export const Header: React.FC<HeaderProps> = ({
             </span>
             <span className="truncate">
               {language === 'hi' 
-                ? 'एसएससी वार्षिक परीक्षा कैलेंडर 2026-27 एवं सीजीएल/जीडी अधिसूचना जारी • ssc.gov.in' 
-                : 'SSC Annual Exam Calendar 2026-27 & CGL/GD Official Notifications Live • ssc.gov.in'}
+                ? 'एसएससी सीएचएसएल टियर-I परीक्षा (3–31 दिसंबर), सीपीओ पेपर-II उत्तर कुंजी व सीजीएल टियर-I अपडेट • ssc.gov.in' 
+                : 'SSC CHSL Tier-I Active (Dec 3–31), CPO Paper-II Answer Key & CGL Tier-I Updates • ssc.gov.in'}
             </span>
           </div>
           <div className="hidden sm:flex items-center gap-3 text-slate-300 text-[11px] flex-shrink-0">
@@ -81,7 +81,7 @@ export const Header: React.FC<HeaderProps> = ({
                   SSC <span className="text-amber-600 dark:text-amber-400">MASTER</span> INDIA
                 </span>
                 <span className="hidden md:inline-block text-[10px] font-bold px-1.5 py-0.5 rounded bg-blue-100 dark:bg-blue-950/80 text-blue-800 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
-                  v2026
+                  v2026.12
                 </span>
               </div>
               <p className="text-[10px] sm:text-xs text-slate-500 dark:text-slate-400 hidden sm:block truncate max-w-xs md:max-w-sm">

@@ -19,14 +19,15 @@ export const UpdatesView: React.FC<UpdatesViewProps> = ({ onNavigate }) => {
   const { language, updatesData, examConfigs } = useApp();
 
   const calendarEvents = [
-    { exam: 'SSC CGL 2026', notifDate: '11-06-2026', closeDate: '10-07-2026', examWindow: 'Sep-Oct 2026', status: 'Active' },
-    { exam: 'SSC CHSL 2026', notifDate: '08-04-2026', closeDate: '07-05-2026', examWindow: 'July 2026', status: 'Upcoming Stage' },
-    { exam: 'SSC MTS & Havaldar 2026', notifDate: '27-06-2026', closeDate: '31-07-2026', examWindow: 'Oct-Nov 2026', status: 'Scheduled' },
-    { exam: 'SSC GD Constable 2026', notifDate: '27-08-2026', closeDate: '05-10-2026', examWindow: 'Jan-Feb 2027', status: 'Application Active' },
-    { exam: 'SSC CPO Sub-Inspector 2026', notifDate: '04-03-2026', closeDate: '29-03-2026', examWindow: 'June 2026', status: 'PET Pending' },
-    { exam: 'SSC JE 2026', notifDate: '28-03-2026', closeDate: '18-04-2026', examWindow: 'June 2026', status: 'Paper-II Scheduled' },
-    { exam: 'SSC Stenographer 2026', notifDate: '26-07-2026', closeDate: '24-08-2026', examWindow: 'Nov-Dec 2026', status: 'Scheduled' },
-    { exam: 'SSC JHT / SHT 2026', notifDate: '02-08-2026', closeDate: '25-08-2026', examWindow: 'Oct-Nov 2026', status: 'Scheduled' }
+    { exam: 'SSC CHSL 2026', notifDate: '08-04-2026', closeDate: '07-05-2026', examWindow: '03-12-2026 to 31-12-2026', status: 'Tier-I Active Now' },
+    { exam: 'SSC CPO Paper-II 2026', notifDate: '04-03-2026', closeDate: '29-03-2026', examWindow: '28-11-2026 (Paper-II)', status: 'Key Out (Dec 4)' },
+    { exam: 'SSC MTS & Havaldar', notifDate: '27-06-2026', closeDate: '31-07-2026', examWindow: '2025–26 Cycle', status: 'Final Vacancies: 8,859' },
+    { exam: 'SSC CGL 2026', notifDate: '11-06-2026', closeDate: '10-07-2026', examWindow: '30-09-2026 to 28-10-2026', status: 'Key Out • Result Awaited' },
+    { exam: 'SSC JE 2026', notifDate: '28-03-2026', closeDate: '18-04-2026', examWindow: '02-11-2026 to 06-11-2026', status: 'Paper-I Key Out (Nov 19)' },
+    { exam: 'SSC Stenographer 2026', notifDate: '26-07-2026', closeDate: '24-08-2026', examWindow: '09-09-2026 to 15-09-2026', status: 'Result Awaited Dec 2026' },
+    { exam: 'SSC Selection Post (Phase-XIV)', notifDate: '26-02-2026', closeDate: '26-03-2026', examWindow: '16-09-2026 to 26-09-2026', status: 'CBE Held • Results Rolling' },
+    { exam: 'SSC JHT / CHT 2026', notifDate: '02-08-2026', closeDate: '25-08-2026', examWindow: '08-09-2026 & 13-09-2026', status: 'Paper-I Result Awaited' },
+    { exam: 'SSC GD Constable 2027', notifDate: 'Awaited (ssc.gov.in)', closeDate: 'TBA', examWindow: 'Q1 2027 (Tentative)', status: 'Upcoming Notification' }
   ];
 
   return (

@@ -24,7 +24,8 @@ import {
   Medal, 
   GraduationCap, 
   Sliders,
-  Sparkles
+  Sparkles,
+  Newspaper
 } from 'lucide-react';
 import { useApp } from '../context/AppContext.tsx';
 import type { ExamId } from '../types/index.ts';
@@ -83,7 +84,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       {/* Sidebar container */}
       <aside
         className={`
-          fixed top-16 bottom-0 left-0 z-40 w-64 sm:w-72 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col transition-transform duration-200 ease-in-out
+          fixed top-[92px] bottom-0 left-0 z-40 w-64 sm:w-72 bg-white dark:bg-slate-900 border-r border-slate-200 dark:border-slate-800 flex flex-col transition-transform duration-200 ease-in-out
           lg:translate-x-0 ${mobileMenuOpen ? 'translate-x-0 shadow-2xl' : '-translate-x-full'}
         `}
       >
@@ -293,6 +294,14 @@ export const Sidebar: React.FC<SidebarProps> = ({
           >
             <Bell className="w-4 h-4 text-rose-600 flex-shrink-0" />
             <span>{language === 'hi' ? 'आधिकारिक अपडेट एवं कैलेंडर' : 'Updates & Annual Calendar'}</span>
+          </button>
+
+          <button
+            onClick={() => handleNav('current-affairs')}
+            className={navItemClass(currentView === 'current-affairs')}
+          >
+            <Newspaper className="w-4 h-4 text-indigo-600 flex-shrink-0" />
+            <span>{language === 'hi' ? 'समसामयिकी (Current Affairs)' : 'SSC Current Affairs 2026'}</span>
           </button>
 
           <button

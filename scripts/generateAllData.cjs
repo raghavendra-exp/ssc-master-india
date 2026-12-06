@@ -73,12 +73,12 @@ const examsMaster = [
       applicationStart: '2026-06-11',
       applicationEnd: '2026-07-10',
       correctionWindow: '2026-07-15 to 2026-07-16',
-      examDate: 'September - October 2026',
+      examDate: 'Tier-I: Sep 30 – Oct 28, 2026 (Key Out Nov 4; Result Awaited)',
       url: 'https://ssc.gov.in',
-      tentativeVacancies: 17727,
-      source: 'Staff Selection Commission Official Gazette Notice (ssc.gov.in)'
+      tentativeVacancies: 10731,
+      source: 'Staff Selection Commission Official Notice (ssc.gov.in)'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Assistant Section Officer (CSS, IB, MEA, Railways), Inspector (Income Tax, Central Excise, GST, Preventive Officer, Examiner), Sub-Inspector (CBI, NIA), Assistant Enforcement Officer, Divisional Accountant, JSO, Auditor, Tax Assistant.',
     stages: [
       {
@@ -166,12 +166,12 @@ const examsMaster = [
       applicationStart: '2026-04-08',
       applicationEnd: '2026-05-07',
       correctionWindow: '2026-05-10 to 2026-05-11',
-      examDate: 'July 2026',
+      examDate: 'Tier-I Active: Dec 3 – Dec 31, 2026',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 3712,
       source: 'SSC Official Notification (ssc.gov.in)'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Lower Division Clerk (LDC), Junior Secretariat Assistant (JSA), Data Entry Operator (DEO), Data Entry Operator Grade A.',
     stages: [
       {
@@ -256,12 +256,13 @@ const examsMaster = [
       notificationDate: '2026-06-27',
       applicationStart: '2026-06-27',
       applicationEnd: '2026-07-31',
-      examDate: 'October - November 2026',
+      examDate: '2025-26 Cycle Final Vacancies (8,859) Out Nov 27, 2026',
       url: 'https://ssc.gov.in',
-      tentativeVacancies: 9583,
-      source: 'Official Staff Selection Commission Notification'
+      tentativeVacancies: 8859,
+      finalVacancies: 8859,
+      source: 'Official Staff Selection Commission Final Vacancy Notice'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Multi-Tasking Staff (Peon, Daftary, Jamadar, Farash, Chowkidar, Mali) across Ministries; Havaldar in CBIC and CBN.',
     stages: [
       {
@@ -341,12 +342,12 @@ const examsMaster = [
       notificationDate: '2026-08-27',
       applicationStart: '2026-08-27',
       applicationEnd: '2026-10-05',
-      examDate: 'January - February 2026/2027',
+      examDate: 'GD 2027 Cycle Notification Awaited (CBE Slated Q1 2027)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 39481,
       source: 'Staff Selection Commission Notification for Constable (GD)'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Constable (General Duty) in BSF, CISF, CRPF, SSB, ITBP, Assam Rifles (AR), Secretariat Security Force (SSF).',
     stages: [
       {
@@ -427,12 +428,12 @@ const examsMaster = [
       notificationDate: '2026-03-04',
       applicationStart: '2026-03-04',
       applicationEnd: '2026-03-29',
-      examDate: 'June 2026',
+      examDate: 'Paper-II Held Nov 28, 2026 (Key Out Dec 4; Objections till Dec 7)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 4187,
       source: 'SSC Official SI in DP & CAPFs Notice'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Sub-Inspector (Executive) in Delhi Police; Sub-Inspector (GD) in BSF, CISF, CRPF, ITBP, SSB.',
     stages: [
       {
@@ -506,12 +507,12 @@ const examsMaster = [
       notificationDate: '2026-03-28',
       applicationStart: '2026-03-28',
       applicationEnd: '2026-04-18',
-      examDate: 'June 2026',
+      examDate: 'Paper-I Held Nov 2–6, 2026 (Key Out Nov 19; Result Awaited)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 1765,
       source: 'Staff Selection Commission JE Notification'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Junior Engineer (Civil/Electrical/Mechanical) in CPWD, MES, Border Roads Organisation (BRO), Central Water Commission (CWC), Farakka Barrage, DGQA, NTRO.',
     stages: [
       {
@@ -590,12 +591,12 @@ const examsMaster = [
       notificationDate: '2026-07-26',
       applicationStart: '2026-07-26',
       applicationEnd: '2026-08-24',
-      examDate: 'November - December 2026',
+      examDate: 'CBE Held Sep 9–15, 2026 (Key Out Sep 23; Result Awaited Dec 2026)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 2006,
       source: 'SSC Official Stenographer Examination Notification'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Stenographer Grade C in Central Ministries and Election Commission; Stenographer Grade D in Subordinate Offices and Attached Offices across India.',
     stages: [
       {
@@ -670,12 +671,12 @@ const examsMaster = [
       notificationDate: '2026-02-26',
       applicationStart: '2026-02-26',
       applicationEnd: '2026-03-26',
-      examDate: 'June 2026',
+      examDate: 'Phase-XIV CBE Held Sep 16–26, 2026 (Results Rolling Out)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 2049,
       source: 'Staff Selection Commission Phase Selection Post Notification'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Technical Superintendent, Laboratory Assistant, Junior Seed Analyst, Research Associate, Data Processing Assistant, Store Keeper, Library Information Assistant across Northern, Central, Eastern, Western, Southern, MP, and North-Eastern regions.',
     stages: [
       {
@@ -736,12 +737,12 @@ const examsMaster = [
       notificationDate: '2026-08-02',
       applicationStart: '2026-08-02',
       applicationEnd: '2026-08-25',
-      examDate: 'October - November 2026',
+      examDate: 'Paper-I Held Sep 8 & 13, 2026 (Key Out Sep 21; Result Awaited)',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 312,
       source: 'Staff Selection Commission JHT Official Notification'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Junior Translation Officer (JTO) in Central Secretariat Official Language Service (CSOLS); JTO in Armed Forces Headquarters; Junior Hindi Translator in subordinate offices; Senior Hindi Translator in Ministries.',
     stages: [
       {
@@ -816,12 +817,12 @@ const examsMaster = [
       notificationDate: '2026-09-01',
       applicationStart: '2026-09-01',
       applicationEnd: '2026-09-30',
-      examDate: 'December 2026',
+      examDate: 'As per SSC 2026–27 Calendar',
       url: 'https://ssc.gov.in',
       tentativeVacancies: 995,
       source: 'Staff Selection Commission Calendar'
     },
-    lastVerified: '2026-09-28',
+    lastVerified: '2026-12-06',
     postsOverview: 'Scientific Assistant in India Meteorological Department (IMD); Grade C / D Limited Departmental Competitive Examination (LDCE).',
     stages: [
       {
@@ -1250,11 +1251,11 @@ const vacanciesData = [
     year: 2026,
     post: 'Combined Graduate Level Posts (Group B & C)',
     department: 'Various Ministries / Departments / Organisations',
-    category: { ur: 7225, obc: 4612, sc: 2680, st: 1410, ews: 1800, esm: 1650, total: 17727 },
+    category: { ur: 4412, obc: 2772, sc: 1715, st: 804, ews: 1028, total: 10731 },
     isTentative: true,
-    source: 'SSC Official Notice Tentative Vacancies for CGL 2026',
+    source: 'SSC Official Revised Tentative Vacancy Notice for CGL 2026 (24 Sep 2026)',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-chsl-2026',
@@ -1266,19 +1267,19 @@ const vacanciesData = [
     isTentative: true,
     source: 'SSC CHSL 2026 Notification',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-mts-2026',
     exam: 'mts',
     year: 2026,
-    post: 'MTS & Havaldar in CBIC/CBN',
+    post: 'MTS (7,841) & Havaldar in CBIC/CBN (1,018)',
     department: 'Various Ministries & CBIC/CBN',
-    category: { ur: 4120, obc: 2450, sc: 1420, st: 710, ews: 883, esm: 910, total: 9583 },
-    isTentative: true,
-    source: 'SSC MTS & Havaldar Notice',
+    category: { ur: 4066, obc: 2203, sc: 950, st: 693, ews: 947, total: 8859 },
+    isTentative: false,
+    source: 'SSC MTS & Havaldar Final Vacancy Notice (27 Nov 2026)',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-gd-2026',
@@ -1290,7 +1291,7 @@ const vacanciesData = [
     isTentative: true,
     source: 'CAPFs / MHA Requisition via SSC',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-cpo-2026',
@@ -1302,7 +1303,7 @@ const vacanciesData = [
     isTentative: true,
     source: 'SSC CPO Notification',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-je-2026',
@@ -1314,7 +1315,7 @@ const vacanciesData = [
     isTentative: true,
     source: 'SSC JE Official Notice',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   },
   {
     id: 'vac-steno-2026',
@@ -1326,7 +1327,7 @@ const vacanciesData = [
     isTentative: true,
     source: 'SSC Stenographer Notification',
     sourceUrl: 'https://ssc.gov.in',
-    lastVerified: '2026-09-28'
+    lastVerified: '2026-12-06'
   }
 ];
 
@@ -1476,66 +1477,79 @@ console.log('Cutoffs data created.');
 const liveUpdatesData = [
   {
     id: 'upd-01',
-    category: 'important',
-    date: '2026-09-25',
+    category: 'deadline',
+    date: '2026-12-04',
     title: {
-      en: 'SSC CGL 2026 Tier-I Examination Schedule & Shift-wise Timings Announced',
-      hi: 'एसएससी सीजीएल 2026 टियर-I परीक्षा कार्यक्रम एवं शिफ्ट-वार समय घोषित'
+      en: 'SSC CPO Paper-II (Held Nov 28) Tentative Answer Key Released — Objection Window Open till Dec 7 (6 PM)',
+      hi: 'एसएससी सीपीओ पेपर-II (28 नवंबर को आयोजित) संभावित उत्तर कुंजी जारी — आपत्ति विंडो 7 दिसंबर शाम 6 बजे तक खुली'
     },
-    exam: 'cgl',
-    linkText: { en: 'Read Official Schedule Notice', hi: 'आधिकारिक कार्यक्रम नोटिस पढ़ें' },
+    exam: 'cpo',
+    linkText: { en: 'Check Answer Key on ssc.gov.in', hi: 'ssc.gov.in पर उत्तर कुंजी देखें' },
     url: 'https://ssc.gov.in',
     isOfficial: true
   },
   {
     id: 'upd-02',
-    category: 'deadline',
-    date: '2026-09-20',
+    category: 'important',
+    date: '2026-12-03',
     title: {
-      en: 'SSC GD Constable 2026 Application Window Closing Soon - Apply Online at ssc.gov.in',
-      hi: 'एसएससी जीडी कांस्टेबल 2026 ऑनलाइन आवेदन अंतिम तिथि निकट - ssc.gov.in पर आवेदन करें'
+      en: 'SSC CHSL Tier-I 2026 Computer-Based Examination Underway (Dec 3 – Dec 31, 2026)',
+      hi: 'एसएससी सीएचएसएल टियर-I 2026 कंप्यूटर आधारित परीक्षा प्रारंभ (3 दिसंबर – 31 दिसंबर 2026)'
     },
-    exam: 'gd',
-    linkText: { en: 'Direct Application Portal', hi: 'सीधा आवेदन पोर्टल' },
+    exam: 'chsl',
+    linkText: { en: 'Download Admit Card / Shift Notice', hi: 'प्रवेश पत्र / शिफ्ट नोटिस देखें' },
     url: 'https://ssc.gov.in',
     isOfficial: true
   },
   {
     id: 'upd-03',
     category: 'new',
-    date: '2026-09-18',
+    date: '2026-11-27',
     title: {
-      en: 'SSC Annual Calendar 2026-2027 Released with Tentative Notification & CBE Dates',
-      hi: 'एसएससी वार्षिक कैलेंडर 2026-2027 संभावित अधिसूचना एवं परीक्षा तिथियों सहित जारी'
+      en: 'SSC MTS & Havaldar Final Vacancies Released: 8,859 Posts Confirmed (7,841 MTS + 1,018 Havaldar)',
+      hi: 'एसएससी एमटीएस एवं हवलदार अंतिम रिक्तियां जारी: 8,859 पद घोषित (7,841 एमटीएस + 1,018 हवलदार)'
     },
-    exam: 'all',
-    linkText: { en: 'View Official SSC Calendar PDF', hi: 'आधिकारिक एसएससी कैलेंडर पीडीएफ देखें' },
+    exam: 'mts',
+    linkText: { en: 'View Final Vacancy Notice', hi: 'अंतिम रिक्ति नोटिस देखें' },
     url: 'https://ssc.gov.in',
     isOfficial: true
   },
   {
     id: 'upd-04',
     category: 'info',
-    date: '2026-09-15',
+    date: '2026-11-27',
     title: {
-      en: 'SSC CHSL 2026 Tier-I Final Answer Keys with Candidate Response Sheets Uploaded',
-      hi: 'एसएससी सीएचएसएल 2026 टियर-I अंतिम उत्तर कुंजी एवं अभ्यर्थी रिस्पांस शीट अपलोड'
+      en: 'Annual Departmental Typing & Stenographer Skill Test 2026 Notice (Scheduled First Week of March 2027)',
+      hi: 'वार्षिक विभागीय टाइपिंग एवं आशुलिपिक कौशल परीक्षा 2026 नोटिस (मार्च 2027 के प्रथम सप्ताह में निर्धारित)'
     },
-    exam: 'chsl',
-    linkText: { en: 'Candidate Portal Login', hi: 'अभ्यर्थी पोर्टल लॉगिन' },
+    exam: 'stenographer',
+    linkText: { en: 'Read Official Skill Test Notice', hi: 'कौशल परीक्षा नोटिस पढ़ें' },
     url: 'https://ssc.gov.in',
     isOfficial: true
   },
   {
     id: 'upd-05',
-    category: 'important',
-    date: '2026-09-10',
+    category: 'info',
+    date: '2026-11-19',
     title: {
-      en: 'Important Instructions for Candidates regarding Physical Efficiency Test (PET/PST) for CPO SI',
-      hi: 'सीपीओ एसआई हेतु शारीरिक दक्षता परीक्षा (PET/PST) के संबंध में महत्वपूर्ण निर्देश'
+      en: 'SSC JE 2026 Paper-I Tentative Answer Key & Response Sheets Uploaded; Paper-I Result Awaited',
+      hi: 'एसएससी जेई 2026 पेपर-I संभावित उत्तर कुंजी व रिस्पांस शीट अपलोड; परिणाम प्रतीक्षित'
     },
-    exam: 'cpo',
-    linkText: { en: 'Read PET/PST Guidelines', hi: 'पीईटी/पीएसटी दिशानिर्देश पढ़ें' },
+    exam: 'je',
+    linkText: { en: 'Candidate Portal Login', hi: 'अभ्यर्थी पोर्टल लॉगिन' },
+    url: 'https://ssc.gov.in',
+    isOfficial: true
+  },
+  {
+    id: 'upd-06',
+    category: 'important',
+    date: '2026-11-04',
+    title: {
+      en: 'SSC CGL 2026 Tier-I Tentative Answer Key Released (Exams Held Sep 30–Oct 28); Result Awaited Dec 2026',
+      hi: 'एसएससी सीजीएल 2026 टियर-I संभावित उत्तर कुंजी जारी; परिणाम दिसंबर 2026 में संभावित'
+    },
+    exam: 'cgl',
+    linkText: { en: 'View CGL Result & Notice Tab', hi: 'सीजीएल परिणाम व नोटिस टैब देखें' },
     url: 'https://ssc.gov.in',
     isOfficial: true
   }
@@ -1720,123 +1734,147 @@ console.log('Books data created.');
 // 7. CURRENT AFFAIRS DATA
 const currentAffairsData = [
   {
-    id: 'ca-2026-09-01',
-    date: '2026-09-26',
-    category: 'National',
-    title: {
-      en: 'Cabinet Approves Expansion of National Highway Network Under PM GatiShakti Plan',
-      hi: 'मंत्रिमंडल ने पीएम गतिशक्ति योजना के तहत राष्ट्रीय राजमार्ग नेटवर्क विस्तार को मंजूरी दी'
-    },
-    summary: {
-      en: 'The Union Cabinet chaired by the Prime Minister has approved 8 major national high-speed corridor projects spanning 936 km with an estimated capital cost of Rs 50,655 crore to boost logistics efficiency across 6 states.',
-      hi: 'प्रधानमंत्री की अध्यक्षता में केंद्रीय मंत्रिमंडल ने 6 राज्यों में लॉजिस्टिक्स दक्षता बढ़ाने हेतु 50,655 करोड़ रुपये की अनुमानित लागत से 936 किमी की 8 प्रमुख हाई-स्पीड कॉरिडोर परियोजनाओं को मंजूरी दी।'
-    },
-    examRelevance: {
-      en: 'Directly relevant for SSC CGL Tier-I & II, CHSL, and MTS General Awareness questions under Economy, Infrastructure, and Government Schemes.',
-      hi: 'एसएससी परीक्षाओं में अर्थव्यवस्था, अवसंरचना एवं सरकारी योजनाओं के अंतर्गत अति महत्वपूर्ण।'
-    },
-    source: 'Press Information Bureau (PIB), Government of India',
-    lastVerified: '2026-09-28',
-    keyFacts: [
-      'Total Project Length: 936 km across 8 key corridors.',
-      'Approved Capital Outlay: Rs 50,655 crore.',
-      'Aims to reduce logistics cost from 14% to under 9% of GDP.'
-    ]
-  },
-  {
-    id: 'ca-2026-09-02',
-    date: '2026-09-22',
-    category: 'Science & Tech',
-    title: {
-      en: 'ISRO Successfully Tests Cryogenic Upper Stage for Gaganyaan Human Spaceflight Mission',
-      hi: 'इसरो ने गगनयान मानव अंतरिक्ष उड़ान मिशन हेतु क्रायोजेनिक अपर स्टेज का सफल परीक्षण किया'
-    },
-    summary: {
-      en: 'The Indian Space Research Organisation (ISRO) successfully conducted the hot test of the human-rated CE20 cryogenic engine at the ISRO Propulsion Complex (IPRC), Mahendragiri, Tamil Nadu for an endurance duration of 720 seconds.',
-      hi: 'इसरो ने महेंद्रगिरि, तमिलनाडु स्थित प्रणोदन परिसर में 720 सेकंड की अवधि हेतु मानव-रेटेड CE20 क्रायोजेनिक इंजन का सफल हॉट टेस्ट किया।'
-    },
-    examRelevance: {
-      en: 'Frequently asked in SSC exams under Science & Technology, Space Missions, and ISRO achievements.',
-      hi: 'विज्ञान एवं प्रौद्योगिकी, अंतरिक्ष मिशन और इसरो उपलब्धियों के अंतर्गत अक्सर पूछा जाता है।'
-    },
-    source: 'ISRO Official Press Release & PIB',
-    lastVerified: '2026-09-28',
-    keyFacts: [
-      'Engine Name: Human-Rated CE20 Cryogenic Engine.',
-      'Testing Facility: IPRC Mahendragiri, Tamil Nadu.',
-      'Mission: Gaganyaan Indian Human Spaceflight Programme.'
-    ]
-  },
-  {
-    id: 'ca-2026-09-03',
-    date: '2026-09-18',
-    category: 'Sports',
-    title: {
-      en: 'India Wins 12 Medals at World Athletics Continental Tour',
-      hi: 'विश्व एथलेटिक्स कॉन्टिनेंटल टूर में भारत ने जीते 12 पदक'
-    },
-    summary: {
-      en: 'Indian track and field contingent secured 5 Gold, 4 Silver, and 3 Bronze medals at the Continental Tour event, featuring top performances in Javelin Throw, Steeplechase, and 400m hurdles.',
-      hi: 'भारतीय ट्रैक एवं फील्ड दल ने भाला फेंक, स्टीपलचेज और 400 मीटर बाधा दौड़ में उत्कृष्ट प्रदर्शन करते हुए 5 स्वर्ण, 4 रजत और 3 कांस्य पदक जीते।'
-    },
-    examRelevance: {
-      en: 'Essential for Sports category questions in SSC GD, CPO, MTS, and CHSL.',
-      hi: 'एसएससी जीडी, सीपीओ, एमटीएस में खेलकूद श्रेणी के प्रश्नों हेतु महत्वपूर्ण।'
-    },
-    source: 'Ministry of Youth Affairs & Sports (MYAS)',
-    lastVerified: '2026-09-28',
-    keyFacts: [
-      'Medal tally: 5 Gold, 4 Silver, 3 Bronze (Total 12).',
-      'Governing body: Athletics Federation of India (AFI).'
-    ]
-  },
-  {
-    id: 'ca-2026-09-04',
-    date: '2026-09-12',
+    id: 'ca-2026-12-01',
+    date: '2026-12-04',
     category: 'Economy',
     title: {
-      en: 'RBI Monetary Policy Committee Maintains Repo Rate at 6.50% to Balance Growth and Inflation',
-      hi: 'आरबीआई मौद्रिक नीति समिति ने विकास और मुद्रास्फीति संतुलन हेतु रेपो दर 6.50% पर अपरिवर्तित रखी'
+      en: 'RBI 64th MPC Meeting Raises Policy Repo Rate by 50 bps to 6.00%; FY27 GDP Forecast at 7.5%',
+      hi: 'आरबीआई की 64वीं मौद्रिक नीति समिति की बैठक में रेपो दर 50 आधार अंक बढ़ाकर 6.00% की गई; FY27 जीडीपी अनुमान 7.5%'
     },
     summary: {
-      en: 'The Reserve Bank of India’s Monetary Policy Committee (MPC) decided to keep the policy Repo Rate unchanged at 6.50% with an ongoing stance focused on "withdrawal of accommodation" to ensure consumer price index (CPI) aligns with the 4% target.',
-      hi: 'आरबीआई की मौद्रिक नीति समिति ने सीपीआई मुद्रास्फीति को 4% के लक्ष्य के अनुरूप बनाए रखने हेतु रेपो दर को 6.50% पर यथावत रखा।'
+      en: 'The Reserve Bank of India Monetary Policy Committee (MPC), chaired by Governor Sanjay Malhotra during its 64th meeting (Dec 2–4, 2026), increased the policy Repo Rate by 50 bps to 6.00%, maintaining a calibrated tightening stance while revising FY27 real GDP growth projection upward to 7.5% and projecting CPI inflation at 5.3%.',
+      hi: 'आरबीआई गवर्नर संजय मल्होत्रा की अध्यक्षता में 2–4 दिसंबर 2026 को हुई 64वीं एमपीसी बैठक में नीतिगत रेपो दर 50 आधार अंक बढ़ाकर 6.00% कर दी गई तथा FY27 वास्तविक जीडीपी वृद्धि अनुमान को बढ़ाकर 7.5% किया गया।'
     },
     examRelevance: {
-      en: 'Directly tested in SSC CGL, CPO, and JE under Banking & Monetary Policy topics.',
-      hi: 'एसएससी परीक्षाओं में मौद्रिक नीति और बैंकिंग शब्दावली के अंतर्गत अनिवार्य प्रश्न।'
+      en: 'Directly tested in SSC CGL, CHSL, CPO, and JE under Banking, Monetary Policy & Indian Economy.',
+      hi: 'एसएससी परीक्षाओं में मौद्रिक नीति, आरबीआई दरें और भारतीय अर्थव्यवस्था के अंतर्गत अति महत्वपूर्ण।'
     },
-    source: 'Reserve Bank of India (RBI) Monetary Policy Statement',
-    lastVerified: '2026-09-28',
+    source: 'Reserve Bank of India (RBI) Official MPC Statement',
+    lastVerified: '2026-12-06',
     keyFacts: [
-      'Repo Rate: 6.50%.',
-      'Standing Deposit Facility (SDF) rate: 6.25%.',
-      'Marginal Standing Facility (MSF) rate: 6.75%.',
-      'Inflation target mandate: 4% (+/- 2%).'
+      'Policy Repo Rate: 6.00% (+50 bps in Dec 2026).',
+      'Standing Deposit Facility (SDF) rate: 5.75%.',
+      'Marginal Standing Facility (MSF) & Bank Rate: 6.25%.',
+      'RBI Governor & MPC Chair: Sanjay Malhotra | FY27 GDP Projection: 7.5%.'
     ]
   },
   {
-    id: 'ca-2026-09-05',
-    date: '2026-09-05',
-    category: 'Environment',
+    id: 'ca-2026-12-02',
+    date: '2026-12-04',
+    category: 'Defence',
     title: {
-      en: 'India Designates Three New Ramsar Wetlands of International Importance',
-      hi: 'भारत ने अंतरराष्ट्रीय महत्व के तीन नए रामसर आर्द्रभूमि स्थल घोषित किए'
+      en: 'Aero India 2027 Ambassadors’ Roundtable Hosted in New Delhi Ahead of 16th Edition in Bengaluru',
+      hi: 'बेंगलुरु में 16वें एयरो इंडिया 2027 से पूर्व नई दिल्ली में राजदूत गोलमेज सम्मेलन आयोजित'
     },
     summary: {
-      en: 'With the addition of 3 new wetlands from Madhya Pradesh, Tamil Nadu, and Karnataka, India’s total tally of Ramsar sites reached 85, placing India among the top countries globally in terms of protected wetland coverage under the Ramsar Convention.',
-      hi: 'मध्य प्रदेश, तमिलनाडु और कर्नाटक से 3 नए आर्द्रभूमि स्थलों के जुड़ने से भारत में रामसर स्थलों की कुल संख्या 85 पहुंच गई है।'
+      en: 'Defence Minister Rajnath Singh chaired the Ambassadors’ Roundtable Conference in New Delhi on December 4, 2026, briefing diplomats and defence attachés from nearly 95 nations ahead of the 16th edition of Aero India scheduled for February 2027 in Bengaluru.',
+      hi: 'रक्षा मंत्री राजनाथ सिंह ने 4 दिसंबर 2026 को नई दिल्ली में एयरो इंडिया 2027 राजदूत गोलमेज सम्मेलन की अध्यक्षता की, जिसमें लगभग 95 देशों के राजनयिकों को फरवरी 2027 में बेंगलुरु में होने वाले 16वें संस्करण की जानकारी दी गई।'
     },
     examRelevance: {
-      en: 'High frequency topic in SSC Static GK & Environmental Ecology.',
-      hi: 'एसएससी स्टेटिक जीके और पर्यावरण में बार-बार पूछे जाने वाले प्रमुख स्थल।'
+      en: 'High-yield Defence & Summits current affair for SSC GD, CPO, CGL, and CHSL.',
+      hi: 'एसएससी जीडी, सीपीओ, सीजीएल एवं सीएचएसएल में रक्षा एवं शिखर सम्मेलन खंड हेतु उपयोगी।'
     },
-    source: 'Ministry of Environment, Forest and Climate Change (MoEFCC)',
-    lastVerified: '2026-09-28',
+    source: 'Press Information Bureau (PIB) / Ministry of Defence',
+    lastVerified: '2026-12-06',
     keyFacts: [
-      'Total Ramsar Sites in India: 85.',
-      'Ramsar Convention signed: 2 February 1971 in Ramsar, Iran.',
-      'World Wetlands Day: Observed annually on 2nd February.'
+      'Event: 16th Aero India (February 2027, Bengaluru).',
+      'India 2026–27 Defence Budget highlighted at Rs 7.85 lakh crore.',
+      'Defence exports expanded to over 80 partner countries.'
+    ]
+  },
+  {
+    id: 'ca-2026-11-03',
+    date: '2026-11-20',
+    category: 'Sports',
+    title: {
+      en: '16th FICCI TURF Global Sports Summit & National Sports and Adventure Awards 2025 Conferred',
+      hi: '16वां फिक्की टर्फ ग्लोबल स्पोर्ट्स समिट एवं राष्ट्रीय खेल व साहसिक पुरस्कार प्रदान किए गए'
+    },
+    summary: {
+      en: 'Union Sports Minister Dr. Mansukh Mandaviya inaugurated the 16th FICCI TURF Global Sports Summit in New Delhi on November 20, 2026, highlighting the Khelo India Scheme outlay of Rs 36,441 crore. Earlier on November 13, 2026, the President presented the National Sports and Adventure Awards 2025 at Rashtrapati Bhavan.',
+      hi: 'केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया ने 20 नवंबर 2026 को नई दिल्ली में 16वें फिक्की टर्फ स्पोर्ट्स समिट का उद्घाटन किया और 36,441 करोड़ रुपये के खेलो इंडिया परिव्यय पर प्रकाश डाला। इससे पूर्व 13 नवंबर को राष्ट्रपति भवन में राष्ट्रीय खेल पुरस्कार प्रदान किए गए।'
+    },
+    examRelevance: {
+      en: 'Frequently asked under Awards, Honours, and Sports Schemes in SSC CGL, CHSL, MTS & GD.',
+      hi: 'एसएससी परीक्षाओं में पुरस्कार, सम्मान और खेल योजनाओं के अंतर्गत प्रमुख प्रश्न।'
+    },
+    source: 'Press Information Bureau (PIB) & Ministry of Youth Affairs & Sports',
+    lastVerified: '2026-12-06',
+    keyFacts: [
+      'Summit Theme: "Powering India’s Sports Economy: Partnerships, Innovation & Global Leadership".',
+      'Khelo India Scheme Outlay highlighted: Rs 36,441 crore.',
+      'National Sports & Adventure Awards conferred at Rashtrapati Bhavan on Nov 13, 2026.'
+    ]
+  },
+  {
+    id: 'ca-2026-11-04',
+    date: '2026-11-20',
+    category: 'Science & Tech',
+    title: {
+      en: 'NITI Aayog Launches India S&T Scoreboard; National Space Day Quiz Winners Visit SDSC SHAR Sriharikota',
+      hi: 'नीति आयोग ने भारत विज्ञान एवं प्रौद्योगिकी स्कोरबोर्ड लॉन्च किया; राष्ट्रीय अंतरिक्ष दिवस विजेताओं का श्रीहरिकोटा दौरा'
+    },
+    summary: {
+      en: 'NITI Aayog unveiled the India S&T Scoreboard for States and UTs on November 3, 2026, to benchmark regional research capacity. In space outreach, MyGov facilitated a scientific tour to ISRO’s Satish Dhawan Space Centre (SDSC SHAR), Sriharikota on November 20, 2026, for National Space Day Quiz winners.',
+      hi: 'नीति आयोग ने 3 नवंबर 2026 को राज्यों/केंद्रशासित प्रदेशों हेतु भारत एसएंडटी स्कोरबोर्ड जारी किया। 20 नवंबर 2026 को राष्ट्रीय अंतरिक्ष दिवस क्विज विजेताओं ने इसरो के सतीश धवन अंतरिक्ष केंद्र (श्रीहरिकोटा) का भ्रमण किया।'
+    },
+    examRelevance: {
+      en: 'Important for Science & Technology, NITI Aayog indices, and ISRO updates in SSC exams.',
+      hi: 'विज्ञान एवं प्रौद्योगिकी, नीति आयोग सूचकांक और इसरो संबंधित प्रश्नों हेतु महत्वपूर्ण।'
+    },
+    source: 'Press Information Bureau (PIB) & NITI Aayog',
+    lastVerified: '2026-12-06',
+    keyFacts: [
+      'India S&T Scoreboard launched by NITI Aayog on Nov 3, 2026.',
+      'Indian Navy also hosted Indo-Pacific Regional Dialogue (IPRD-2026) in New Delhi (Nov 3–5, 2026).',
+      'SDSC SHAR (Satish Dhawan Space Centre) is located at Sriharikota, Andhra Pradesh.'
+    ]
+  },
+  {
+    id: 'ca-2026-11-05',
+    date: '2026-11-15',
+    category: 'Defence',
+    title: {
+      en: 'Bilateral Exercises Tiger Triumph 2026 (India–US) & 12th Mitra Shakti 2026 (India–Sri Lanka) Conducted',
+      hi: 'भारत–अमेरिका अभ्यास टाइगर ट्रायम्फ 2026 एवं 12वां भारत–श्रीलंका मित्र शक्ति अभ्यास आयोजित'
+    },
+    summary: {
+      en: 'The 5th edition of the India–US tri-service Humanitarian Assistance and Disaster Relief (HADR) exercise Tiger Triumph 2026 commenced in Visakhapatnam in early November 2026, while the 12th edition of India–Sri Lanka joint military exercise Mitra Shakti 2026 was held at Maduru Oya, Sri Lanka.',
+      hi: 'नवंबर 2026 में विशाखापत्तनम में भारत–अमेरिका त्रि-सेवा मानवीय सहायता अभ्यास टाइगर ट्रायम्फ के 5वें संस्करण तथा श्रीलंका के मदुरु ओया में भारत–श्रीलंका संयुक्त सैन्य अभ्यास मित्र शक्ति के 12वें संस्करण का आयोजन हुआ।'
+    },
+    examRelevance: {
+      en: 'Joint Military Exercises are one of the highest-frequency Static/Current GK questions in SSC.',
+      hi: 'संयुक्त सैन्य अभ्यास एसएससी की परीक्षाओं में सर्वाधिक पूछे जाने वाले विषयों में से एक हैं।'
+    },
+    source: 'Press Information Bureau (PIB) / Indian Armed Forces',
+    lastVerified: '2026-12-06',
+    keyFacts: [
+      'Tiger Triumph 2026: 5th Edition • India & USA (Tri-Service HADR at Visakhapatnam).',
+      'Mitra Shakti 2026: 12th Edition • India & Sri Lanka (Maduru Oya, Sri Lanka).'
+    ]
+  },
+  {
+    id: 'ca-2026-11-06',
+    date: '2026-11-13',
+    category: 'Schemes',
+    title: {
+      en: 'PM’s Awards for Excellence in Public Administration 2026 Portal Launched; 16 Awards Across 3 Categories',
+      hi: 'लोक प्रशासन में उत्कृष्टता हेतु प्रधानमंत्री पुरस्कार 2026 पोर्टल लॉन्च; 3 श्रेणियों में 16 पुरस्कार'
+    },
+    summary: {
+      en: 'The Department of Administrative Reforms and Public Grievances (DARPG) launched the registration portal (pmawards.gov.in) for the Prime Minister’s Awards for Excellence in Public Administration 2026 on November 13, 2026, featuring 16 awards across Holistic District Development, Aspirational Blocks, and Innovations with a Rs 20 lakh incentive grant per winning unit.',
+      hi: 'प्रशासनिक सुधार और लोक शिकायत विभाग (DARPG) ने 13 नवंबर 2026 को प्रधानमंत्री लोक प्रशासन उत्कृष्टता पुरस्कार 2026 पोर्टल लॉन्च किया, जिसमें 3 श्रेणियों के तहत 16 पुरस्कार एवं विजेता इकाई को 20 लाख रुपये की प्रोत्साहन राशि शामिल है।'
+    },
+    examRelevance: {
+      en: 'Key Government Schemes & Governance current affairs for SSC CGL Tier-II and Selection Post.',
+      hi: 'एसएससी सीजीएल टियर-II एवं चयन पद परीक्षाओं में सरकारी योजनाओं एवं सुशासन हेतु महत्वपूर्ण।'
+    },
+    source: 'Press Information Bureau (PIB) / DARPG',
+    lastVerified: '2026-12-06',
+    keyFacts: [
+      'Portal: www.pmawards.gov.in (Nomination deadline: Jan 4, 2027).',
+      'Total Awards: 16 across Holistic Development, Aspirational Blocks & Innovations.',
+      'Incentive Grant: Rs 20 lakh + Trophy + Scroll for winning districts/organisations.'
     ]
   }
 ];

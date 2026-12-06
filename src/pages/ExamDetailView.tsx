@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { 
   Award, 
   Calendar, 
@@ -19,7 +19,7 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext.tsx';
 import { Breadcrumbs } from '../components/Breadcrumbs.tsx';
-import type { ExamId } from '../types/index.ts';
+import type { ExamConfig, ExamId } from '../types/index.ts';
 
 interface ExamDetailViewProps {
   examId: ExamId;
@@ -28,12 +28,57 @@ interface ExamDetailViewProps {
 
 export const ExamDetailView: React.FC<ExamDetailViewProps> = ({ examId, onNavigate }) => {
   const { language, examConfigs, postsData, vacanciesData, cutoffsData } = useApp();
-  const config = examConfigs[examId] || examConfigs.cgl;
+  const baseConfig = examConfigs[examId] || examConfigs.cgl;
 
   // Selected pattern year (versioning)
-  const [selectedYear, setSelectedYear] = useState<string>('2026');
+  const [selectedYear, setSelectedYear] = useState<string>('Latest');
+  const [versionedConfig, setVersionedConfig] = useState<ExamConfig>(baseConfig);
+  const [isLoadingVersion, setIsLoadingVersion] = useState<boolean>(false);
   const [activeTab, setActiveTab] = useState<'pattern' | 'syllabus' | 'eligibility' | 'posts' | 'notification'>('pattern');
-  const [expandedStage, setExpandedStage] = useState<string>(config.stages[0]?.stageId || 'stage-0');
+  const [expandedStage, setExpandedStage] = useState<string>(baseConfig.stages[0]?.stageId || 'stage-0');
+
+  // Reset expanded stage when switching exams
+  useEffect(() => {
+    setExpandedStage(baseConfig.stages[0]?.stageId || 'stage-0');
+    setVersionedConfig(baseConfig);
+  }, [examId, baseConfig]);
+
+  // Dynamically load versioned JSON (/data/exams/{exam}/{year|latest}.json)
+  useEffect(() => {
+    if (selectedYear === 'Latest') {
+      setVersionedConfig(baseConfig);
+      return;
+    }
+
+    let cancelled = false;
+    setIsLoadingVersion(true);
+    fetch(`./data/exams/${examId}/${selectedYear.toLowerCase()}.json`)
+      .then(res => {
+        if (!res.ok) throw new Error('Version JSON not found');
+        return res.json();
+      })
+      .then((data: ExamConfig) => {
+        if (!cancelled) {
+          setVersionedConfig(data);
+        }
+      })
+      .catch(() => {
+        if (!cancelled) {
+          setVersionedConfig(baseConfig);
+        }
+      })
+      .finally(() => {
+        if (!cancelled) {
+          setIsLoadingVersion(false);
+        }
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, [examId, selectedYear, baseConfig]);
+
+  const config = versionedConfig;
 
   // Filter posts related to this exam
   const examPosts = postsData.filter(p => p.exam === examId);
@@ -76,7 +121,9 @@ export const ExamDetailView: React.FC<ExamDetailViewProps> = ({ examId, onNaviga
           <div className="flex-shrink-0 bg-slate-950/60 p-3 rounded-2xl border border-slate-700/80 backdrop-blur-xs">
             <div className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5 flex items-center justify-between">
               <span>{language === 'hi' ? 'परीक्षा पैटर्न संस्करण' : 'Exam Pattern Version'}</span>
-              <span className="text-emerald-400 text-[10px]">● Live Data</span>
+              <span className="text-emerald-400 text-[10px]">
+                {isLoadingVersion ? '● Loading...' : `● ${config.examId}`}
+              </span>
             </div>
             <div className="flex items-center gap-1.5">
               {['2024', '2025', '2026', 'Latest'].map(yr => (

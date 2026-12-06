@@ -30,6 +30,7 @@ import { EsmCenterView } from './pages/EsmCenterView.tsx';
 import { UpdatesView } from './pages/UpdatesView.tsx';
 import { StudyPlannerView } from './pages/StudyPlannerView.tsx';
 import { BookmarksView } from './pages/BookmarksView.tsx';
+import { CurrentAffairsView } from './pages/CurrentAffairsView.tsx';
 
 import { ShieldCheck, Heart, ExternalLink, ArrowUp } from 'lucide-react';
 
@@ -133,6 +134,8 @@ export const App: React.FC = () => {
         return <EsmCenterView onNavigate={navigateTo} />;
       case 'updates':
         return <UpdatesView onNavigate={navigateTo} />;
+      case 'current-affairs':
+        return <CurrentAffairsView onNavigate={navigateTo} />;
       case 'study-planner':
         return <StudyPlannerView onNavigate={navigateTo} />;
       case 'bookmarks':
@@ -236,6 +239,7 @@ export const App: React.FC = () => {
                 <li><button onClick={() => navigateTo('typing-lab')} className="hover:text-blue-600 dark:hover:text-blue-400">Typing & DEST Lab</button></li>
                 <li><button onClick={() => navigateTo('steno-lab')} className="hover:text-blue-600 dark:hover:text-blue-400">Steno Dictation Lab</button></li>
                 <li><button onClick={() => navigateTo('speed-lab')} className="hover:text-blue-600 dark:hover:text-blue-400">Mental Math & Speed Lab</button></li>
+                <li><button onClick={() => navigateTo('current-affairs')} className="hover:text-blue-600 dark:hover:text-blue-400">SSC Current Affairs 2026</button></li>
                 <li><button onClick={() => navigateTo('post-preferences')} className="hover:text-blue-600 dark:hover:text-blue-400">Post Preference Builder</button></li>
                 <li className="pt-1">
                   <a 
